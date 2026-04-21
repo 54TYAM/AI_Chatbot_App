@@ -81,11 +81,8 @@ This project is open-source and available under the MIT License.
 👨‍💻 Author
 
 Your Name
-📧 your-email@example.com
+📧 sy415801@gmail.com
 
-🔗 https://github.com/your-username
+🔗 https://github.com/5ATYAM
 
 ⭐ If you like this project, don't forget to give it a star!
-
-
----
